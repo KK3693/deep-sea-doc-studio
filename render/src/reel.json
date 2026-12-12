@@ -1,0 +1,132 @@
+[
+ {
+  "scene": "reveal",
+  "mood": "tension",
+  "start": 0.0,
+  "lines": [
+   {
+    "text": "Those aren't lights.",
+    "start": 0.6,
+    "end": 1.688
+   },
+   {
+    "text": "They're the tips of its fins.",
+    "start": 2.688,
+    "end": 4.203
+   },
+   {
+    "text": "And they belong to an oceanic whitetip shark.",
+    "start": 5.053,
+    "end": 7.399
+   },
+   {
+    "text": "It circles. You float.",
+    "start": 8.249,
+    "end": 9.508
+   }
+  ],
+  "end": 10.308
+ },
+ {
+  "scene": "size",
+  "mood": "dark",
+  "start": 10.308,
+  "lines": [
+   {
+    "text": "So how big is it, really?",
+    "start": 11.108,
+    "end": 12.537
+   },
+   {
+    "text": "An oceanic whitetip can grow to about three and a half metres.",
+    "start": 13.387,
+    "end": 16.929
+   },
+   {
+    "text": "That's roughly the length of a small car, or two of you lying head to toe.",
+    "start": 17.779,
+    "end": 21.811
+   }
+  ],
+  "end": 22.611
+ },
+ {
+  "scene": "y1945",
+  "mood": "sober",
+  "start": 22.611,
+  "lines": [
+   {
+    "text": "Then came the most famous one.",
+    "start": 23.411,
+    "end": 25.075
+   },
+   {
+    "text": "Just after midnight on the thirtieth of July, 1945, the cruiser U.S.S. Indianapolis is hit by two torpedoes from a Japanese submarine.",
+    "start": 25.925,
+    "end": 36.271
+   },
+   {
+    "text": "She sinks in twelve minutes.",
+    "start": 37.121,
+    "end": 38.679
+   }
+  ],
+  "end": 39.479
+ },
+ {
+  "scene": "choice",
+  "mood": "tension",
+  "start": 39.479,
+  "lines": [
+   {
+    "text": "You've got three options.",
+    "start": 40.279,
+    "end": 41.601
+   },
+   {
+    "text": "A: swim as hard as you can for the boat.",
+    "start": 42.451,
+    "end": 44.542
+   },
+   {
+    "text": "B: stay at the surface, and keep completely still.",
+    "start": 45.392,
+    "end": 48.144
+   },
+   {
+    "text": "C: go back under, turn to face it, and stay vertical.",
+    "start": 48.994,
+    "end": 51.895
+   },
+   {
+    "text": "Choose now, before I give you the answer.",
+    "start": 52.745,
+    "end": 54.857
+   },
+   {
+    "text": "Option A feels right. It's wrong.",
+    "start": 55.707,
+    "end": 57.435
+   }
+  ],
+  "end": 58.235
+ },
+ {
+  "scene": "fins",
+  "mood": "sober",
+  "start": 58.235,
+  "lines": [
+   {
+    "text": "Oceanic whitetip fins were about seventy times more common than official trade records said.",
+    "start": 59.035,
+    "end": 64.603
+   },
+   {
+    "text": "The researchers concluded that more than ninety-five percent of the trade in this species is illegal.",
+    "start": 65.453,
+    "end": 70.787
+   }
+  ],
+  "end": 72.387
+ }
+]

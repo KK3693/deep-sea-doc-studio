@@ -1,0 +1,13 @@
+render/node_modules/
+render/public/full_mix.wav
+render/out/
+tools/models/*
+!tools/models/.gitkeep
+out/*
+!out/.gitkeep
+check/*
+!check/.gitkeep
+episode/voice.wav
+__pycache__/
+*.part
+*.part.mp4

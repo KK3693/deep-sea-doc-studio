@@ -1,0 +1,19 @@
+# Oceanic whitetip: cold open to the promise line (example episode)
+* Narration only. One paragraph per block; a blank line starts a new paragraph; ## starts a new beat.
+* [pause] adds 0.3 s after a sentence (before a reveal).
+
+## Cold open
+
+Imagine this. You're floating in a life vest, alone, in the middle of the ocean. The water is warm and tastes of fuel oil. The ship is gone, and the nearest land is four hundred kilometres away. But there's one rule out here: stay afloat, and wait. So far, nothing has noticed you.
+
+Then you look down. Far below you, there's a small white light. Then another. Then four, circling slowly upward.
+
+Those aren't lights. [pause] They're the tips of its fins. And they belong to an oceanic whitetip shark. It circles. You float.
+
+## Why it's different + the promise
+
+When most people picture the most dangerous shark in the world, they picture a great white. Jacques Cousteau, the famous ocean explorer, picked a different one. He called the oceanic whitetip the most dangerous of all sharks.
+
+And here's what's odd. It isn't the biggest shark, and it isn't the fastest. Most sharks live near a coast, a reef, or a river mouth. This one lives out in the open ocean, where there's almost nothing to eat. So it investigates everything that floats. It follows ships. It follows whales. And for most of the twentieth century, it was usually the first shark to arrive after a ship went down.
+
+By the end of this, you'll know why it was the shark nobody wanted to see after a shipwreck, what really happened in the water in 1945, and exactly what you'd do if it started circling you. So let's find out exactly why you'd never want to meet one.
