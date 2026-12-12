@@ -25,7 +25,8 @@ You need: a paid Claude plan (Pro is enough), and two free programs: **Node.js**
 1. **Download this folder.** On this page: **Code → Download ZIP**.
 2. **Unblock it.** Right-click the zip → **Properties** → tick **Unblock** → **OK**.
    (Windows blocks scripts that came from the internet; this one click allows them.)
-3. **Extract it.** Right-click the zip → **Extract All** → choose your Desktop.
+3. **Extract it.** Right-click the zip → **Extract All** → choose your Desktop. Open the new folder until you see
+   `1-DOCTOR.bat` (Windows puts a `deep-sea-doc-studio-main` folder inside another one); that is "this folder" below.
 4. **Install Node.js.** [nodejs.org](https://nodejs.org) → the **LTS** download → run it, click Next to the end.
 5. **Install Python 3.12.** [python.org/downloads](https://www.python.org/downloads/) → Python 3.12 →
    **Windows installer (64-bit)**. On the first screen, tick **Add python.exe to PATH**, then **Install Now**.
