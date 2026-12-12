@@ -8,7 +8,7 @@ description: Plan, research, script, voice and render narrated 2D motion-graphic
 Long-form (10-18 min, 16:9, 2560x1440, 30 fps) narrated documentaries about one dangerous animal, told to "you",
 drawn as FLAT 2D VECTOR MOTION GRAPHICS in code (React + SVG in Remotion), never with an image or video generator.
 Every style number below was measured on every frame of 11 Depth Theory videos (293,061 frames at 30 fps) and on the
-"most replayed" graphs of 17. Not affiliated with Depth Theory: copy the craft and the numbers, never their stories,
+"most replayed" graphs of the 11 that have one. Not affiliated with Depth Theory: copy the craft and the numbers, never their stories,
 lines, jokes, characters, music or shots.
 
 ## The folder (what the person has on their computer)
