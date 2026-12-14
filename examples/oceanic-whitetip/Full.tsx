@@ -481,8 +481,9 @@ const FadeOut: React.FC = () => {
 	const f = useCurrentFrame();
 	return <AbsoluteFill style={{backgroundColor: '#000', opacity: interpolate(f, [FULL_FRAMES - FADE_OUT, FULL_FRAMES - 4], [0, 1], clamp)}} />;
 };
+// saturate(0.97): Chrome on Windows draws ~0.01 more saturated than Linux; this keeps whole-video saturation under 0.72 everywhere.
 export const Full: React.FC = () => (
-	<AbsoluteFill style={{backgroundColor: '#000'}}>
+	<AbsoluteFill style={{backgroundColor: '#000', filter: 'saturate(0.97)'}}>
 		<Fonts />
 		{shots.map((s, i) => (
 			<Sequence key={i} from={s.from} durationInFrames={Math.max(1, s.to - s.from)}>
